@@ -1,1 +1,4 @@
-[Use cases](Use cases)
+- [Home](Home)
+  - [Use cases](Use cases)
+  - [Goals](Goals)
+  - [Meetings](Meetings)
