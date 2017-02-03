@@ -1,1 +1,3 @@
-Welcome to the IHM-dictionary wiki!
+ - [Use cases](Use cases)
+ - [Goals](Goals)
+ - [Meetings](Meetings)
