@@ -1,0 +1,3 @@
+ - Capture pertinent information for IHM modeling from a number of software packages and research groups (e.g. IMP, Rosetta, etc.)
+ - Deposit IHM models in PDB-dev
+ - Fully visualize models in suitable software (e.g. ChimeraX)
