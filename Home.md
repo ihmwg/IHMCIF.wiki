@@ -1,3 +1,3 @@
- - [Use cases](Use cases)
+ - [Use cases](Use-cases)
  - [Goals](Goals)
  - [Meetings](Meetings)
