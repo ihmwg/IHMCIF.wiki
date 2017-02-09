@@ -4,6 +4,6 @@ subgroup is welcome to attend some or all of these meetings - please contact
 [Brinda Vallat at RCSB](mailto:brinda.vallat@rcsb.org) so she can add you
 to the Skype call.
 
- - [IHM Meeting Summary 2-2-2017](IHM_Meeting_Summary_2-2-2017.md)
- - [IHM Meeting Summary 2-9-2017](IHM_Meeting_Summary_2-9-2017.md)
+ - [IHM Meeting Summary 2-2-2017](IHM_Meeting_Summary_2-2-2017)
+ - [IHM Meeting Summary 2-9-2017](IHM_Meeting_Summary_2-9-2017)
 
