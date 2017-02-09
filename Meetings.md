@@ -5,4 +5,5 @@ subgroup is welcome to attend some or all of these meetings - please contact
 to the Skype call.
 
  - [IHM Meeting Summary 2-2-2017](IHM_Meeting_Summary_2-2-2017.md)
+ - [IHM Meeting Summary 2-9-2017](IHM_Meeting_Summary_2-9-2017.md)
 
