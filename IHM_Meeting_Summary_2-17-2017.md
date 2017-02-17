@@ -8,9 +8,10 @@ Attended by BW and BV
     - [Issue 2](https://github.com/ihmwg/IHM-dictionary/issues/2) (closed): Added new table for all external files. 
     - Add other ab initio models as a starting model source. 
     - Add sequence identity denominator in `ihm_starting_comparative_models`
+    - Need dictionary changes to be adopted to IMP models - Nup84, exosome and mediator (Noted by TG via email). 
 
 2. Add more IMP structures to PDB-Dev
-    - Nup 82 is next in line.
+    - Nup82 is next in line.
     - Need PDB-Dev ids on deposition.
 
 3. Follow up from Salilab meeting
