@@ -6,4 +6,5 @@ to the Skype call.
 
  - [IHM Meeting Summary 2-2-2017](IHM_Meeting_Summary_2-2-2017)
  - [IHM Meeting Summary 2-9-2017](IHM_Meeting_Summary_2-9-2017)
+ - [IHM Meeting Summary 2-17-2017](IHM_Meeting_Summary_2-17-2017)
 
