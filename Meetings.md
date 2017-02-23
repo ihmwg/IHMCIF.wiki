@@ -1,4 +1,4 @@
-We meet weekly via Skype to discuss issues. Typical meetings
+We meet weekly via Skype to discuss the dictionary. Typical meetings
 are on Thursdays at 9am Pacific time (noon Eastern). Any member of the
 subgroup is welcome to attend some or all of these meetings - please contact
 [Brinda Vallat at RCSB](mailto:brinda.vallat@rcsb.org) so she can add you
@@ -8,7 +8,8 @@ We aim to include a larger group at the meetings roughly once a month, where hig
 
 # Past meeting summaries
 
- - [IHM Meeting Summary 2-2-2017](IHM_Meeting_Summary_2-2-2017)
- - [IHM Meeting Summary 2-9-2017](IHM_Meeting_Summary_2-9-2017)
- - [IHM Meeting Summary 2-17-2017](IHM_Meeting_Summary_2-17-2017)
+ - [IHM Meeting Summary Feb 2, 2017](IHM_Meeting_Summary_Feb-2-2017)
+ - [IHM Meeting Summary Feb 9, 2017](IHM_Meeting_Summary_Feb-9-2017)
+ - [IHM Meeting Summary Feb 17, 2017](IHM_Meeting_Summary_Feb-17-2017)
+ - [IHM Meeting Summary Feb 23, 2017](IHM_Meeting_Summary_Feb-23-2017)
 
