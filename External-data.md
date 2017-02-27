@@ -10,3 +10,11 @@ Where an existing repository isn't available, it is possible to deposit files so
 Modeling generally uses processed data (for example, an EM map). Where possible, both the processed data and the original raw data (for example, a set of EM micrographs) should be deposited somewhere.
 
 The state of each experimental field is summarized below.
+
+## FRET
+
+*Domain experts*: Claus Seidel
+
+*File formats*: [Photon-HDF5](https://photon-hdf5.github.io/) (see also the [FRETBursts software](https://github.com/tritemio/FRETBursts))
+
+*Data linked from mmCIF*: pairs of interaction sites?
