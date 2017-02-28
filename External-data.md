@@ -48,7 +48,7 @@ The state of each experimental field is summarized below.
 
 *Domain experts*: Juri Rappsilber, Alexander Leitner
 
-*File formats*: simple tabulated data, [mzIdentML](http://www.psidev.info/mzidentml) version 2.0 (in preparation)
+*File formats*: simple tabulated data, [mzIdentML](http://www.psidev.info/mzidentml) version 2.0 (in preparation, [draft format](https://github.com/HUPO-PSI/mzIdentML/tree/master/specification_document/specdoc1_2))
 
 *Data linked from mmCIF*: tabulated sets of proximate residues (e.g. [for the yeast Nup84 complex](https://github.com/integrativemodeling/nup84/blob/master/data/EDC_XL_122013.new.dat)), spectra/peaklists (e.g. [for the yeast Mediator complex](http://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=9e98a8d3fd404615bdd064d75463f3c3))
 
