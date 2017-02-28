@@ -2,7 +2,7 @@ Data used for the modeling (generally, experimental data) should not be stored d
 
  - *size*: some experimental datasets are extremely large, so it's not efficient to store them in a text-based format like mmCIF.
  - *existing standards*: little point in developing a new format to store something when an existing format has wide adoption (e.g. MRC format for EM maps).
- - *deduplication*: little point in duplicating data that's already available elsewhere.
+ - *duplication*: little point in duplicating data that's already available elsewhere.
  - *domain expertise*: experts in each experimental field are better qualified to determine the file formats, database structure, etc.
 
 Where an existing repository isn't available, it is possible to deposit files somewhere and obtain a DOI (for example, [Zenodo](https://zenodo.org/)), but this should be considered a temporary measure until a database is established.
@@ -10,14 +10,6 @@ Where an existing repository isn't available, it is possible to deposit files so
 Modeling generally uses processed data (for example, an EM map). Where possible, both the processed data and the original raw data (for example, a set of EM micrographs) should be deposited somewhere.
 
 The state of each experimental field is summarized below.
-
-## FRET
-
-*File formats*: [Photon-HDF5](https://photon-hdf5.github.io/) (see also the [FRETBursts software](https://github.com/tritemio/FRETBursts))
-
-*Data linked from mmCIF*: pairs of interaction sites?
-
-*Repositories*: *none* (?)
 
 ## EM
 
@@ -29,6 +21,14 @@ The state of each experimental field is summarized below.
  - 3D maps: [EMDB](https://www.ebi.ac.uk/pdbe/emdb/)
  - Micrographs: [EMPIAR](https://www.ebi.ac.uk/pdbe/emdb/empiar/)
  - Class averages: *none* (?)
+
+## NMR
+
+*File formats*: [NEF](http://mmcif.wwpdb.org/dictionaries/mmcif_nef.dic/Index/), [NMR-STAR](http://www.bmrb.wisc.edu/formats.html)
+
+*Data linked from mmCIF*:
+
+*Repositories*: [BMRB](http://www.bmrb.wisc.edu)
 
 ## SAS
 
@@ -47,3 +47,11 @@ The state of each experimental field is summarized below.
 *Repositories*:
  - Sets of proximate residues: *none* (?)
  - Peaklists: [ProteomeXchange](http://www.proteomexchange.org/), [MASSIVE](https://massive.ucsd.edu/), [PRIDE](https://www.ebi.ac.uk/pride/archive/)
+
+## FRET
+
+*File formats*: [Photon-HDF5](https://photon-hdf5.github.io/) (see also the [FRETBursts software](https://github.com/tritemio/FRETBursts))
+
+*Data linked from mmCIF*: pairs of interaction sites?
+
+*Repositories*: *none* (?)
