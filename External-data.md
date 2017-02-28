@@ -54,4 +54,4 @@ The state of each experimental field is summarized below.
 
 *Repositories*:
  - Sets of proximate residues: *none* (?)
- - Peaklists: [ProteomeXchange](http://www.proteomexchange.org/), [MASSIVE](https://massive.ucsd.edu/)
+ - Peaklists: [ProteomeXchange](http://www.proteomexchange.org/), [MASSIVE](https://massive.ucsd.edu/), [PRIDE](https://www.ebi.ac.uk/pride/archive/)
