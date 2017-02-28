@@ -13,8 +13,6 @@ The state of each experimental field is summarized below.
 
 ## FRET
 
-*Domain experts*: Claus Seidel
-
 *File formats*: [Photon-HDF5](https://photon-hdf5.github.io/) (see also the [FRETBursts software](https://github.com/tritemio/FRETBursts))
 
 *Data linked from mmCIF*: pairs of interaction sites?
@@ -22,8 +20,6 @@ The state of each experimental field is summarized below.
 *Repositories*: *none* (?)
 
 ## EM
-
-*Domain experts*: Ardan Patwardhan
 
 *File formats*: MRC
 
@@ -36,17 +32,13 @@ The state of each experimental field is summarized below.
 
 ## SAS
 
-*Domain experts*: Al Kikhney
-
-*File formats*: SAS profiles, ...
+*File formats*: SAS profiles, [SASCIF](http://mmcif.wwpdb.org/dictionaries/mmcif_sas.dic/Index/)
 
 *Data linked from mmCIF*: SAXS profile, *ab initio* shape
 
 *Repositories*: [SASBDB](https://www.sasbdb.org/)
 
 ## XL-MS
-
-*Domain experts*: Juri Rappsilber, Alexander Leitner
 
 *File formats*: simple tabulated data, [mzIdentML](http://www.psidev.info/mzidentml) version 2.0 (in preparation, [draft format](https://github.com/HUPO-PSI/mzIdentML/tree/master/specification_document/specdoc1_2))
 
