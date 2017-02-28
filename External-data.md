@@ -20,3 +20,16 @@ The state of each experimental field is summarized below.
 *Data linked from mmCIF*: pairs of interaction sites?
 
 *Repositories*: *none* (?)
+
+## EM
+
+*Domain experts*: Ardan Patwardhan
+
+*File formats*: MRC
+
+*Data linked from mmCIF*: raw micrographs, 2D class averages, 3D maps
+
+*Repositories*:
+ - 3D maps: [EMDB](https://www.ebi.ac.uk/pdbe/emdb/)
+ - Micrographs: [EMPIAR](https://www.ebi.ac.uk/pdbe/emdb/empiar/)
+ - Class averages: *none* (?)
