@@ -33,3 +33,13 @@ The state of each experimental field is summarized below.
  - 3D maps: [EMDB](https://www.ebi.ac.uk/pdbe/emdb/)
  - Micrographs: [EMPIAR](https://www.ebi.ac.uk/pdbe/emdb/empiar/)
  - Class averages: *none* (?)
+
+## SAS
+
+*Domain experts*: Al Kikhney
+
+*File formats*: SAS profiles, ...
+
+*Data linked from mmCIF*: SAXS profile, *ab initio* shape
+
+*Repositories*: [SASBDB](https://www.sasbdb.org/)
