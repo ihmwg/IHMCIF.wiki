@@ -1,4 +1,4 @@
  - [Use cases](Use-cases)
  - [Goals](Goals)
- - [External data](External data)
+ - [External data](External-data)
  - [Meetings](Meetings)
