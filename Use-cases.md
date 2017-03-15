@@ -19,3 +19,7 @@
 # Hummer Lab (COMPLEXES, EROS)
  - ATG1-complex: Tetramer of tetramers (Atg17-Atg31-Atg29-Atg1-Atg13), 4448 residues. Missing residues and loops modeled as flexible linkers (3 rigid domains, 52 linkers). EROS refined coarse-grained simulations (COMPLEXES, 1AA =1bead) using SAXS data. Ensemble of ~100 dynamic structures.
  - ESCRT-I-II supercomplex: multi-subunit protein complex. Stoichiometry is known and crystal structures exist for the large rigid domains. Experimental conformation data exist from both smFRET and EPR on the same complex. Flexible linkers and rigid domains are modeled with a coarse grained MC simulation approach (1AA = 1bead), in silico smFRET and EPR experiments are performed and evaluated against the experimental data.
+
+# Other (deposited elsewhere)
+ - NMR, SAXS, SANS and even EM used in generating a protein/RNA complex: PDB entry [4by9](https://pdbe.org/4by9), BMRB entry [19400](http://www.bmrb.wisc.edu/data_library/summary/index.php?bmrbId=19400): http://europepmc.org/abstract/MED/24121435  
+ - RNA structural analysis using NRM-SAXS/WAXS: https://www.ncbi.nlm.nih.gov/pubmed/26655855
