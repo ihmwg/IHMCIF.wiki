@@ -3,7 +3,6 @@
  - [SEA complex](https://salilab.org/sea/): chemical crosslinks with ambiguity (stoichiometry of the complex not known experimentally, but likely contains multiple copies of at least some subunits)
  - [IMP Tutorial](https://integrativemodeling.org/systems/tutorial): use of chemical crosslink data in combination with fit to a 3D cryoEM map
  - [PhoQ](https://salilab.org/phoq): modeling in multiple states (open/closed form)
- - See https://github.com/salilab/mmcif for the mmCIF dictionary we’re developing to represent these models
 
 # Schwede Lab (ModelArchive, MA; SwissModel, SMNG; OpenStructure, OST):
  - Modeling of homomers, heteromers with ligands (in protein - protein interfaces)
