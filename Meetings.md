@@ -10,7 +10,7 @@ We aim to include a larger group at the meetings roughly once a month, where hig
 ### Schedule for monthly meetings
 
  - February 23, 2017
- - April 6, 2017 (instead of March 30, 2017)
+ - April 6, 2017 (instead of March 30, 2017), at **8am** Pacific time
  - April 27, 2017
  - May 25, 2017
  - June 29, 2017
