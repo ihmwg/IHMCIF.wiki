@@ -11,8 +11,7 @@ We aim to include a larger group at the meetings roughly once a month, where hig
 
  - February 23, 2017 at **9am** Pacific time
  - April 6, 2017 at **8am** Pacific time
- - May 18, 2017
- - June 15, 2017
+ - June 1 or June 8, 2017 (to be decided by doodle poll)
  - July 13, 2017
 
 ### Past meeting summaries
@@ -31,3 +30,4 @@ We aim to include a larger group at the meetings roughly once a month, where hig
  - [IHM Meeting Summary Apr 20, 2017](IHM-Meeting-Summary-Apr-20-2017)
  - [IHM Meeting Summary Apr 25, 2017](IHM-Meeting-Summary-Apr-25-2017)
  - [IHM Meeting Summary May 4, 2017](IHM-Meeting-Summary-May-4-2017)
+ - [IHM Meeting Summary May 11, 2017](IHM-Meeting-Summary-May-11-2017)
