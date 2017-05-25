@@ -7,6 +7,7 @@ Attended by BW, TG, JW and BV
 [issue 30](https://github.com/ihmwg/IHM-dictionary/issues/30)). This documentation will address the 
 following points. 
     - The lower left image corner (image pixel index 0,0) should be at x,y,z = (0,0,0).
+    - The image should be in the XY plane. 
     - The 2D image is scaled by the `pixel_size_width` and `pixel_size_height` from the `ihm_2dem_class_average_restraint` table. 
     - The tranformation is applied after scaling and hence the translation vector should account for the scaling. 
     - Clarify whether the model should be moved to fit the image or if the image should be moved to fit the model 
