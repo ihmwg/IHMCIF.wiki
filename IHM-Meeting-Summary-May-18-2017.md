@@ -17,6 +17,6 @@ following points.
 
 2. It is preferable for large sphere model ensembles to be in binary format. This facilitates faster loading. 
    MMTF is the preferable binary format but it does not currently support coarse-grained I/H models. So, as a
-   temporary solution, a binary dump of co-ordinates in dcd format can be used along with the mmCIF file that
-   can be used to infer topology. Refer to the corresponding [IMP issue](https://github.com/salilab/imp/issues/964).
+   temporary solution, a binary dump of co-ordinates in dcd format can be used. The topology comes from the 
+   `ihm_sphere_obj_site` and `atom_site` tables. Refer to the corresponding [IMP issue](https://github.com/salilab/imp/issues/964).
 
