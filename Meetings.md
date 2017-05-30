@@ -11,7 +11,7 @@ We aim to include a larger group at the meetings roughly once a month, where hig
 
  - February 23, 2017 at **9am** Pacific time
  - April 6, 2017 at **8am** Pacific time
- - June 1 or June 8, 2017 (to be decided by doodle poll)
+ - June 8, 2017 (to be decided by doodle poll)
  - July 13, 2017
 
 ### Past meeting summaries
