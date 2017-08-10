@@ -39,3 +39,10 @@ We aim to include a larger group at the meetings roughly once a month, where hig
  - [IHM Meeting Summary Jun 23, 2017](IHM-Meeting-Summary-Jun-23-2017)
  - [IHM Meeting Summary Jun 29, 2017](IHM-Meeting-Summary-Jun-29-2017)
  - No meeting on Jul 6, 2017
+ - Jul 13, 2017 (No meeting summary)
+ - Jul 20, 2017 (No meeting summary)
+ - [IHM Meeting Summary Jul 27, 2017](IHM-Meeting-Summary-Jul-27-2017)
+ - No meeting on Aug 3, 2017
+ - [IHM Meeting Summary Aug 10, 2017](IHM-Meeting-Summary-Aug-10-2017)
+ - No meetings on Aug 17, Aug 24, and Aug 31, 2017
+
