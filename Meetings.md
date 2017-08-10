@@ -12,7 +12,7 @@ We aim to include a larger group at the meetings roughly once a month, where hig
  - February 23, 2017 at **9am** Pacific time
  - April 6, 2017 at **8am** Pacific time
  - June 8, 2017 (at **8am** Pacific time)
- - August 3, 2017
+ - September 21, 2017
 
 ### Past meeting summaries
 
