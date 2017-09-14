@@ -5,14 +5,14 @@ subgroup is welcome to attend some or all of these meetings - please contact
 [Brinda Vallat at RCSB](mailto:brinda.vallat@rcsb.org) so she can add you
 to the Skype call.
 
-We aim to include a larger group at the meetings roughly once a month, where higher level topics will be discussed. If you can only attend a small number of meetings, we recommend these monthly meetings. The last monthly meeting was on April 6th, 2017. This page will be updated when the next monthly meeting is scheduled. As for the regular meetings, please contact Brinda Vallat so she can add you.
+We aim to include a larger group at the meetings roughly once a month, where higher level topics will be discussed. If you can only attend a small number of meetings, we recommend these monthly meetings. The last monthly meeting was on June 8th, 2017. This page will be updated when the next monthly meeting is scheduled. As for the regular meetings, please contact Brinda Vallat so she can add you.
 
 ### Tentative schedule for monthly meetings
 
  - February 23, 2017 at **9am** Pacific time
  - April 6, 2017 at **8am** Pacific time
  - June 8, 2017 (at **8am** Pacific time)
- - September 21, 2017
+ - October 19, 2017
 
 ### Past meeting summaries
 
@@ -46,4 +46,5 @@ We aim to include a larger group at the meetings roughly once a month, where hig
  - [IHM Meeting Summary Aug 10, 2017](IHM-Meeting-Summary-Aug-10-2017)
  - No meetings on Aug 17, Aug 24, and Aug 31, 2017
  - [IHM Meeting Summary Sep 7, 2017](IHM-Meeting-Summary-Sep-7-2017)
+ - [IHM Meeting Summary Sep 14, 2017](IHM-Meeting-Summary-Sep-14-2017)
 
