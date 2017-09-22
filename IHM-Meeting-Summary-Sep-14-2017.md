@@ -1,4 +1,4 @@
-### IHM Meeting Summary Sep 7, 2017
+### IHM Meeting Summary Sep 14, 2017
 
 Attended by Ben Webb, Tom Goddard, David Castillo, John Westbrook and Brinda Vallat
 
