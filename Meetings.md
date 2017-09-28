@@ -48,4 +48,5 @@ We aim to include a larger group at the meetings roughly once a month, where hig
  - [IHM Meeting Summary Sep 7, 2017](IHM-Meeting-Summary-Sep-7-2017)
  - [IHM Meeting Summary Sep 14, 2017](IHM-Meeting-Summary-Sep-14-2017)
  - [IHM Meeting Summary Sep 21, 2017](IHM-Meeting-Summary-Sep-21-2017)
+ - [IHM Meeting Summary Sep 28, 2017](IHM-Meeting-Summary-Sep-28-2017)
 
