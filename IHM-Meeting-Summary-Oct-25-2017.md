@@ -4,6 +4,7 @@ Attended by Ben Webb, Tom Goddard, Lukas Hoenig, and Brinda Vallat
 
 1. Atomistic models of [HSA](https://github.com/ihmwg/IHM-dictionary/tree/master/examples/hsa) are now available on GitHub. 
    - `ihm_external_files.file_format` can be added to address the `*.dms` file extension for predicted contacts file on Zenodo. 
+   - `ihm_cross_link_restraint.restraint_type` can be added in order to visualize restraint violation on ChimeraX. 
    - Chimera can visualize the atomistic models, however ChimeraX visualization of atomistic models is in progress.
 
 2. The [mmCIF Dictionary Suite](https://sw-tools.rcsb.org/apps/MMCIF-DICT-SUITE/index.html) does not compile on Ubuntu 17. Lukas
