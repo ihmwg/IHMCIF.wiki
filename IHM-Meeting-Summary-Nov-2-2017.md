@@ -14,6 +14,7 @@ The meeting was a short one. The discussion was focused on:
    - hRev 7/3 complex from University of Connecticut (in process). Skype meeting has been
      scheduled with the depositor for Monday, November 6th, at 10:00 AM Eastern Time. 
    - Integrin heterodimer modeled using Rosetta (in process)
+   - HADDOCK structures (yet to be deposited)
 
 3. Next week's meeting is cancelled due to scheduling conflicts. The next meeting will be on 
    Thursday, November 16th, at 12:00 PM Eastern time. This is planned to be a large group
