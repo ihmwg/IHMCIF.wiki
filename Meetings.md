@@ -5,16 +5,16 @@ subgroup is welcome to attend some or all of these meetings - please contact
 [Brinda Vallat at RCSB](mailto:brinda.vallat@rcsb.org) so she can add you
 to the Skype call.
 
-**Next weekly meeting is on Thursday, November 16th, at 9AM PT / 12PM ET / 6PM CEST.**
+**Next weekly meeting is on Thursday, November 30th, at 9AM PT / 12PM ET / 6PM CEST.**
 
-We aim to include a larger group at the meetings roughly once a month, where higher level topics will be discussed. If you can only attend a small number of meetings, we recommend these monthly meetings. The last monthly meeting was on June 8th, 2017. This page will be updated when the next monthly meeting is scheduled. As for the regular meetings, please contact Brinda Vallat so she can add you.
+We aim to include a larger group at the meetings roughly once a month, where higher level topics will be discussed. If you can only attend a small number of meetings, we recommend these monthly meetings. The last monthly meeting was on November 16th, 2017. This page will be updated when the next monthly meeting is scheduled. As for the regular meetings, please contact Brinda Vallat so she can add you.
 
 ### Tentative schedule for monthly meetings
 
  - February 23, 2017 at **9am** Pacific time
  - April 6, 2017 at **8am** Pacific time
  - June 8, 2017 (at **8am** Pacific time)
- - November 16, 2017 (Doodle poll to be set up to find a convenient time)
+ - November 16, 2017 (**1pm** Pacific time)
 
 ### Past meeting summaries
 
@@ -57,4 +57,6 @@ We aim to include a larger group at the meetings roughly once a month, where hig
  - [IHM Meeting Summary Oct 25, 2017](IHM-Meeting-Summary-Oct-25-2017)
  - [IHM Meeting Summary Nov 2, 2017](IHM-Meeting-Summary-Nov-2-2017)
  - No meeting on Nov 9, 2017
+ - [IHM Meeting Summary Nov 16, 2017](IHM-Meeting-Summary-Nov-16-2017)
+ - No meeting on Nov 23, 2017
 
