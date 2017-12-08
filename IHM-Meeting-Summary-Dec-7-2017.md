@@ -15,11 +15,11 @@ The discussion addressed the following:
 3. [Issue 47](https://github.com/ihmwg/IHM-dictionary/issues/47): Preliminary definitions for 
    [generic distance restraints](https://github.com/ihmwg/IHM-dictionary/blob/master/generic_distance_restraint.dic) 
    are available in a separate file on Github and will be merged with the 
-   [IHM dictionary,](https://github.com/ihmwg/IHM-dictionary/blob/master/ihm-extension.dic) once finalized.  
-   These may also account for the interface mapping restraints discussed in 
+   [IHM dictionary,](https://github.com/ihmwg/IHM-dictionary/blob/master/ihm-extension.dic) once finalized. These may 
+   also account for the interface mapping restraints discussed in 
    [Issue 46](https://github.com/ihmwg/IHM-dictionary/issues/46). 
-   Further discussion is required to figure out how these restraints could be represented so that they can be
-   useful for visualization and validation (map back to the molecular system and multi-scale model representation). 
+   Further discussion is required to figure out how these restraints could be mapped back to the molecular system 
+   and the multi-scale model representation so that they can be used for visualization and validation. 
 
 4. IHM dictionary update: Following the discussion in the IHM dictionary manuscript, the category describing 
    time-ordered ensembles (`IHM_TIME_ORDERED_ENSEMBLE`) has been replaced with a generic category that describes 
