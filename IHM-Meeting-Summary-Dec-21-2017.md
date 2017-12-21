@@ -7,9 +7,11 @@ Attended by Ben Webb and Brinda Vallat
 2. The three structures published in the following paper could be deposited to PDB-Dev. 
 Zhu J, Luo BH, Barth P, Schonbrun J, Baker D, Springer TA. The structure of a 
 receptor with two associating transmembrane domains on the cell surface: integrin
-alphaIIbbeta3. Mol Cell. 2009 Apr 24;34(2):234-49. doi: 10.1016/j.molcel.2009.02.022. 
+alphaIIbbeta3. Mol Cell. 2009 Apr 24;34(2):234-49. 
+[doi: 10.1016/j.molcel.2009.02.022](https://doi.org/10.1016/j.molcel.2009.02.022).
 
 We require further information to clarify the following. 
+
     - Is the experimental data available in any repository? If not, can they 
       be put into zenodo to obtain a DOI? Using the DOI from the publication may 
       not be appropriate because it will make the data inaccessible to software 
