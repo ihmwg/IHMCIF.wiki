@@ -5,6 +5,7 @@ Attended by Ben Webb and Brinda Vallat
 1. The IHM dictionary paper has been submitted. 
 
 2. The three structures published in the following paper could be deposited to PDB-Dev. 
+
 Zhu J, Luo BH, Barth P, Schonbrun J, Baker D, Springer TA. The structure of a 
 receptor with two associating transmembrane domains on the cell surface: integrin
 alphaIIbbeta3. Mol Cell. 2009 Apr 24;34(2):234-49. 
