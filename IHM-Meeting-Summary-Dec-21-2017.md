@@ -12,11 +12,11 @@ alphaIIbbeta3. Mol Cell. 2009 Apr 24;34(2):234-49.
 
 We require further information to clarify the following. 
 
-    - Is the experimental data available in any repository? If not, can they 
+  - Is the experimental data available in any repository? If not, can they 
       be put into zenodo to obtain a DOI? Using the DOI from the publication may 
       not be appropriate because it will make the data inaccessible to software 
       applications.  
-    - It is not clear which tables from the supplementary material are relevant. 
+  - It is not clear which tables from the supplementary material are relevant. 
 
 3. Support for Model Archive [modeling dictionary](https://github.com/JuergenHaasSIB/modeling_dictionary): 
    Juergen has requested examples with expanded modeling protocols with seperate steps for 
