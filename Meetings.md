@@ -5,7 +5,7 @@ subgroup is welcome to attend some or all of these meetings - please contact
 [Brinda Vallat at RCSB](mailto:brinda.vallat@rcsb.org) so she can add you
 to the Skype call.
 
-**Next weekly meeting is on Thursday, January 4th 2018, at 9AM PT / 12PM ET / 6PM CEST.**
+**Next weekly meeting is on Friday, January 12th 2018, at 9AM PT / 12PM ET / 6PM CEST.**
 
 We aim to include a larger group at the meetings roughly once a month, where higher level topics will be discussed. If you can only attend a small number of meetings, we recommend these monthly meetings. The last monthly meeting was on November 16th, 2017. To be notified of the next monthly meeting, check this page or subscribe to the [IHM-repval mailing list](https://salilab.org/mailman/listinfo/ihm-repval). If you'd like to attend, please contact Brinda Vallat so she can add you (as above).
 
@@ -63,4 +63,5 @@ We aim to include a larger group at the meetings roughly once a month, where hig
  - [IHM Meeting Summary Dec 7, 2017](IHM-Meeting-Summary-Dec-7-2017)
  - [IHM Meeting Summary Dec 14, 2017](IHM-Meeting-Summary-Dec-14-2017)
  - [IHM Meeting Summary Dec 21, 2017](IHM-Meeting-Summary-Dec-21-2017)
+ - [IHM Meeting Summary Jan 4, 2018](IHM-Meeting-Summary-Jan-4-2018)
 
