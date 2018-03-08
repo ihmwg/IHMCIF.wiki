@@ -8,7 +8,9 @@ Attended by Ben Webb, Tom Goddard, Mikael Trellet and Brinda Vallat
    ChimeraX respectively. Any exisiting ChimeraX IHM code that is relevant may be added to this
    repository. 
 
-2. [Issue 58](https://github.com/ihmwg/IHM-dictionary/issues/58): BV will address this issue. 
+2. [Issue 58](https://github.com/ihmwg/IHM-dictionary/issues/58): BV will address this issue based on
+   information regarding solid geometry primitives provided [here](https://en.wikipedia.org/wiki/Solid_geometry)
+   and [here](https://en.wikipedia.org/wiki/Torus). The aim is to be as generic as possible. 
 
 3. NPC structure may be released soon. SAS data has been added in the recent update. Other related 
    structures such as Nup133 are still in progress. We are waiting for data from SJ.  
