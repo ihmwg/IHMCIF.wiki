@@ -6,6 +6,7 @@ Attended by Ben Webb and Brinda Vallat
    `ihm_modeling_post_process` category, add the following optional data items: 
    - `struct_assembly_id` 
    - `dataset_group_id`
+
    This would apply for the post-process step that uses a different sub-assembly
    or dataset group. 
 
@@ -17,19 +18,20 @@ Attended by Ben Webb and Brinda Vallat
    Creating a separate category to identify the missing residues will be useful only if 
    additional metadata regarding why the residues are missing is included. BW will provide
    a set of enumerations that provide the reasons why some regions are included in the
-   `ihm_struct_assembly` table, but are missing from the modeled structure (done). 
+   `ihm_struct_assembly` table, but are missing from the modeled structure 
+   ([done](https://github.com/ihmwg/IHM-dictionary/issues/57)). 
 
 3. [Issue 58](https://github.com/ihmwg/IHM-dictionary/issues/58): 
    Initial set of definitions are available 
    [here](https://github.com/ihmwg/IHM-dictionary/blob/master/geometric_object_restraints.dic). 
-   - Some redundancies that can be removed (albeit at the cost of flexibility) include: 
+   - Some redundancies can be removed (albeit at the cost of flexibility): 
        - Scaling factor in the transformation category
        - Base plane in torus and half-torus defintions (default can be XY plane and transformation
          can be applied to generate other planes)
        - `ihm_geometric_object_center` (default can be 0,0,0 and the tranformation can be applied to
          move the center)
    - Are Euler angles the best way to represent rotation of 3D geometric objects, especially due
-     to the various conventions? 
+     to the various conventions? Also include clock-wise rotations in the set of conventions. 
    - The spatial restraints table is yet to be reviewed.
    - More discussion to follow after BW generates an example. 
 
