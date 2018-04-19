@@ -11,7 +11,7 @@ Attended by Ben Webb, Tom Goddard, Mikael Trellet, Frank Alber, John Westbrook a
    did not work with ChimeraX. FA will provide examples and a set of requirements for representing
    these structures. The dictionary will be extended to address these requirements.  
 
-3. The "large" group IHM meeting is due. May 17th 2018 may be a suitable date. 
+3. The "large" group IHM meeting is due. May 17th 2018 is the tentative date. 
 
 4. The next meeting will be on Thursday, April 26th 2018, at 12:00 PM Eastern time. 
 
