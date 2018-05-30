@@ -5,17 +5,18 @@ subgroup is welcome to attend some or all of these meetings - please contact
 [Brinda Vallat at RCSB](mailto:brinda.vallat@rcsb.org) so she can add you
 to the Skype call.
 
-**Next weekly meeting is on Thursday, May 24th 2018, at 7AM PT / 10AM ET / 4PM CEST.**
+**Next weekly meeting is on Thursday, May 31st 2018, at 9AM PT / 12AM ET / 6PM CEST.**
 
-We aim to include a larger group at the meetings roughly once a month, where higher level topics will be discussed. If you can only attend a small number of meetings, we recommend these monthly meetings. The last monthly meeting was on November 16th, 2017. To be notified of the next monthly meeting, check this page or subscribe to the [IHM-repval mailing list](https://salilab.org/mailman/listinfo/ihm-repval). If you'd like to attend, please contact Brinda Vallat so she can add you (as above).
+We aim to include a larger group at the meetings roughly once in three months, where higher level topics will be discussed. If you can only attend a small number of meetings, we recommend these quarterly meetings. The last quarterly meeting was on May 24th, 2018. To be notified of the next quarterly meeting, check this page or subscribe to the [IHM-repval mailing list](https://salilab.org/mailman/listinfo/ihm-repval). If you'd like to attend, please contact Brinda Vallat so she can add you (as above).
 
-### Tentative schedule for monthly meetings
+### Tentative schedule for quarterly meetings
 
  - February 23, 2017 at **9am** Pacific time
  - April 6, 2017 at **8am** Pacific time
  - June 8, 2017 (at **8am** Pacific time)
  - November 16, 2017 (**1pm** Pacific time)
  - May 24, 2018 (**7am** Pacific time)
+ - Sep 6, 2018 (time tbd)
 
 ### Past meeting summaries
 
@@ -83,4 +84,5 @@ We aim to include a larger group at the meetings roughly once a month, where hig
  - No meeting on May 3, 2018
  - No meeting on May 10, 2018
  - [IHM Meeting Summary May 17, 2018](IHM-Meeting-Summary-May-17-2018)
+ - [IHM Meeting Summary May 24, 2018](IHM-Meeting-Summary-May-24-2018)
 
