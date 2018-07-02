@@ -3,11 +3,11 @@
 Attended by Ben Webb, Tom Goddard and Brinda Vallat
 
 1. The discussion was focused on visualization of I/H structures. 
-    - Need to revisit [issue3](https://github.com/ihmwg/IHM-dictionary/issues/3) 
+    - Need to revisit [issue 3](https://github.com/ihmwg/IHM-dictionary/issues/3) 
       so that other software developers, including Chimera/ChimeraX developers,
       can support the IHM-dictionary. 
     - Usability issues on Chimera will not be addressed at present (see related
-   [ticket](http://plato.cgl.ucsf.edu/trac/chimera/ticket/16277#comment:2)
+   [ticket](http://plato.cgl.ucsf.edu/trac/chimera/ticket/16277#comment:2))
     - Next steps may require active discussions with [VMD](http://www.ks.uiuc.edu/Research/vmd/) 
    and/or [PYMOL](https://pymol.org/2/) developers. 
 
