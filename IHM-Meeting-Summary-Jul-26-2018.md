@@ -7,7 +7,7 @@ Attended by Ben Webb, Tom Goddard and Brinda Vallat
    repository. 
 
 2. Issues [65](https://github.com/ihmwg/IHM-dictionary/issues/65)
-   [66](https://github.com/ihmwg/IHM-dictionary/issues/66) will be
+   and [66](https://github.com/ihmwg/IHM-dictionary/issues/66) will be
    addressed soon. 
 
 3. A user pointed out an [issue](https://github.com/ihmwg/IHM-dictionary/issues/68) 
