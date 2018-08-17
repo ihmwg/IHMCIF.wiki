@@ -93,5 +93,5 @@ We aim to include a larger group at the meetings roughly once in three months, w
  - [IHM Meeting Summary Jul 26, 2018](IHM-Meeting-Summary-Jul-26-2018)
  - [IHM Meeting Summary Aug 2, 2018](IHM-Meeting-Summary-Aug-2-2018)
  - No meeting on Aug 9, 2018
- - [IHM Meeting Summary Aug 2, 2018](IHM-Meeting-Summary-Aug-16-2018)
+ - [IHM Meeting Summary Aug 16, 2018](IHM-Meeting-Summary-Aug-16-2018)
 
