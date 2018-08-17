@@ -11,7 +11,7 @@ Attended by Ben Webb, Mikael Trellet, Tom Goddard, Brinda Vallat and John Westbr
 2. Discussions are ongoing for creating data standards for archiving the results of MD simulations. There will be a
    workshop in Europe regarding the same.  
 
-3. Issue [70](https://github.com/ihmwg/IHM-dictionary/issues/70): The proposal is to include a pointer to the model 
+3. [Issue 70](https://github.com/ihmwg/IHM-dictionary/issues/70): The proposal is to include a pointer to the model 
    number within the `struct_group` categories that are derived from the `atom_site` cateogory. This will allow for
    multi-state ensembles that comprise of constitutionally or conformationally different models. The proposed change 
    would make the data model clean, but can cause a lot of redundancy (in cases where the ensembles are truly homogeneous). 
