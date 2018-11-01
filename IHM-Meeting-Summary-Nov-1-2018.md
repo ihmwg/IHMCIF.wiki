@@ -17,7 +17,8 @@ Attended by Ben Webb and Brinda Vallat
 
 3. Categories pertaining to crosslinking restraints do not allow for non-polymeric entities. 
    Distance restraints with non-polymeric entities can however be addressed using 
-   `ihm_derived_distance_restraint` category. 
+   [`ihm_derived_distance_restraint`](http://mmcif.wwpdb.org/dictionaries/mmcif_ihm.dic/Categories/ihm_derived_distance_restraint.html) 
+   category. 
 
 4. No meeting on November 8th. Next meeting is on Thursday, November 15th at 9AM PT / 12PM ET / 6PM CEST. 
 
