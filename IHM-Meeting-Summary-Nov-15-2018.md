@@ -23,11 +23,11 @@ Attended by Ben Webb, Mikael Trellet, Tom Goddard and Brinda Vallat
 4. Deposition of genome structures require a different mechanism of handling ensembles. Currently, a limited
    set of representatives are included in the IHM data file and the ensemble is referenced as an external file
    (may be in DCD format). Additionally, the localization density of the ensemble may be provided using 
-   `ihm_gaussian_object_ensemble` or as an external file. However, for genome structures, picking a limited
-   set of representative is arbitrary because the structure corresponds to the entire ensemble. The full
-   ensemble should either be contained within the IHM data file or referenced as an external file. Whichever
-   method is chosen, consideration should be given to file size as well as ease and speed of data retrieval 
-   (especially for visualization). 
+   [`ihm_gaussian_object_ensemble`](http://mmcif.wwpdb.org/dictionaries/mmcif_ihm.dic/Categories/ihm_gaussian_obj_ensemble.html) 
+   or as an external file. However, for genome structures, picking a limited set of representatives is arbitrary 
+   because the structure corresponds to the entire ensemble. The full ensemble should either be contained within 
+   the IHM data file or referenced as an external file. Whichever method is chosen, consideration should be given 
+   to file size as well as ease and speed of data retrieval (especially for visualization). 
 
 5. Work is in progress to organize an IHM workshop during the 2019 Biophysical society meeting at Baltimore.
 
