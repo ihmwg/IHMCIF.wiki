@@ -2,8 +2,10 @@
 
 Attended by Ben Webb, Mikael Trellet, Tom Goddard and Brinda Vallat
 
-1. Incorporating support for the IHM-dictionary within HADDOCK using the python-ihm library 
-   is in progress. Support has been included for ligands and modified residues. 
+1. Incorporating support for the [IHM-dictionary](https://github.com/ihmwg/IHM-dictionary) 
+   within [HADDOCK](http://milou.science.uu.nl/services/HADDOCK2.2/haddock.php) using the 
+   [python-ihm](https://github.com/ihmwg/python-ihm) library is in progress. Support has 
+   been included for ligands and modified residues. 
 
 2. [Issue 76](https://github.com/ihmwg/IHM-dictionary/issues/76): Issue created to address 
    inclusion of multiple extension dictionaries in the 
@@ -20,7 +22,7 @@ Attended by Ben Webb, Mikael Trellet, Tom Goddard and Brinda Vallat
 
 4. Deposition of genome structures require a different mechanism of handling ensembles. Currently, a limited
    set of representatives are included in the IHM data file and the ensemble is referenced as an external file
-   (in mmCIF format or DCD format). Additionally, the localization density of the ensemble may be provided using 
+   (may be in DCD format). Additionally, the localization density of the ensemble may be provided using 
    `ihm_gaussian_object_ensemble` or as an external file. However, for genome structures, picking a limited
    set of representative is arbitrary because the structure corresponds to the entire ensemble. The full
    ensemble should either be contained within the IHM data file or referenced as an external file. Whichever
