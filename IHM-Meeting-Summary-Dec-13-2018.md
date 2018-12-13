@@ -2,7 +2,7 @@
 
 Attended by Ben Webb, Tom Goddard, and Brinda Vallat
 
-1. Update on [issue 76](https://github.com/ihmwg/IHM-dictionary/issues/76): 
+1. [Issue 76](https://github.com/ihmwg/IHM-dictionary/issues/76): 
    The [PDBx/mmCIF dictionary](http://mmcif.wwpdb.org/dictionaries/mmcif_pdbx_v50.dic/Index/) 
    and each extension dictionary (e.g.: [IHM-dictionary](https://github.com/ihmwg/IHM-dictionary), 
    [FLR-dictionary](https://github.com/ihmwg/FLR-dictionary)) will be maintained separately and 
@@ -21,7 +21,7 @@ Attended by Ben Webb, Tom Goddard, and Brinda Vallat
    [`pdbx_include_dictionary`](http://mmcif.wwpdb.org/dictionaries/mmcif_ddl.dic/Categories/pdbx_include_dictionary.html), 
    [`pdbx_include_category`](http://mmcif.wwpdb.org/dictionaries/mmcif_ddl.dic/Categories/pdbx_include_category.html), 
    [`pdbx_include_item`](http://mmcif.wwpdb.org/dictionaries/mmcif_ddl.dic/Categories/pdbx_include_item.html)). 
-   Work is in progress to develop software that supports the updated DDL. 
+   Work is in progress to develop software that support the updated DDL. 
 
 2. [Issue 38](https://github.com/ihmwg/IHM-dictionary/issues/38): This issue is dependent on 
    [issue 76](https://github.com/ihmwg/IHM-dictionary/issues/76) because several data files in 
@@ -32,7 +32,7 @@ Attended by Ben Webb, Tom Goddard, and Brinda Vallat
    information in exisiting data files, so that we can keep track of which dictionary version the data
    files are compliant with. 
 
-3. As pointed out in the discussion in [issue 3](https://github.com/ihmwg/IHM-dictionary/issues/3),
+3. As pointed out in the discussion on [issue 3](https://github.com/ihmwg/IHM-dictionary/issues/3),
    internal audit records that identify the content specifications of the data file are required.
 
 4. Next meeting is on Thursday, December 20th, at 9AM PT / 12PM ET / 6PM CEST.
