@@ -113,5 +113,5 @@ We aim to include a larger group at the meetings roughly once in three months, w
  - [IHM Meeting Summary Dec 13, 2018](IHM-Meeting-Summary-Dec-13-2018)
  - [IHM Meeting Summary Dec 20, 2018](IHM-Meeting-Summary-Dec-20-2018)
  - No meeting on Dec 27, 2018 (Winter holidays)
- - [IHM Meeting Summary Jan 3, 2019](IHM-Meeting-Summary-Jan-03-2019)
+ - [IHM Meeting Summary Jan 3, 2019](IHM-Meeting-Summary-Jan-3-2019)
 
