@@ -34,7 +34,7 @@ Attended by Ben Webb, Mikael Trellet and Brinda Vallat
 
 3. [Issue 31](https://github.com/ihmwg/python-ihm/issues/31):
    Due to issues with MMTF and BinaryCIF (accessing a particular model from an 
-   ensemble can be cumbersome with both), Ben is looking to develop a new binary 
+   ensemble can be cumbersome with both), Ben is looking to create a new binary 
    format to help replace the RMF format in IMP completely. 
 
 4. Next meeting is on Thursday, March 7th 2019, at 9AM PT / 12PM ET / 6PM CEST.
