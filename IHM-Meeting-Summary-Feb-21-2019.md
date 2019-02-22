@@ -13,8 +13,8 @@ Attended by Ben Webb, Mikael Trellet and Brinda Vallat
    information. The solution is to create a separate category for identifying
    interface residues which will include an `ordinal_id`, `feature_id` 
    (pointing to the residue/residue-range), `dataset_list_id` (pointing
-   to the experimental dataset) and a textual description of the property.  
-   The `ordinal_id` allows for the same residue to be identified using
+   to the experimental dataset) and a textual description of the property. The 
+   `ordinal_id` allows for the same residue to be identified using
    multiple experimental sources. The `ihm_derived_distance_restraint` 
    category can be used to enumerate the distance restraints used by HADDOCK. 
    Since `dataset_list_id` is not relevant in this category for this case, '.' 

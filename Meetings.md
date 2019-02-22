@@ -5,7 +5,7 @@ subgroup is welcome to attend some or all of these meetings - please contact
 [Brinda Vallat at RCSB](mailto:brinda.vallat@rcsb.org) so she can send you
 the link to the Zoom meeting.
 
-**Next weekly meeting is on Wednesday, March 7th 2019, at 9AM PT / 12PM ET / 6PM CEST.**
+**Next weekly meeting is on Thursday, March 7th 2019, at 9AM PT / 12PM ET / 6PM CEST.**
 
 We aim to include a larger group at the meetings roughly once in three months, where higher level topics will be discussed. If you can only attend a small number of meetings, we recommend these quarterly meetings. The last quarterly meeting was on September 13th, 2018. To be notified of the next quarterly meeting, check this page or subscribe to the [IHM-repval mailing list](https://salilab.org/mailman/listinfo/ihm-repval). If you'd like to attend, please contact Brinda Vallat.
 
