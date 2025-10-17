@@ -7,7 +7,7 @@ the link to the Zoom meeting.
 
 **Next weekly meeting is on Thursday, March 28th 2019, at 9AM PT / 12PM ET / 5PM CEST.**
 
-We aim to include a larger group at the meetings roughly once in three months, where higher level topics will be discussed. If you can only attend a small number of meetings, we recommend these quarterly meetings. The last quarterly meeting was on September 13th, 2018. To be notified of the next quarterly meeting, check this page or subscribe to the [IHM-repval mailing list](https://salilab.org/mailman/listinfo/ihm-repval). If you'd like to attend, please contact Brinda Vallat.
+We aim to include a larger group at the meetings roughly once in three months, where higher level topics will be discussed. If you can only attend a small number of meetings, we recommend these quarterly meetings. The last quarterly meeting was on September 13th, 2018. To be notified of the next quarterly meeting, check this page. If you'd like to attend, please contact Brinda Vallat.
 
 ### Tentative schedule for quarterly meetings
 
